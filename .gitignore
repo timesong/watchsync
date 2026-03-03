@@ -1,0 +1,21 @@
+# Binaries
+watchsync
+watchsync.exe
+watchsync-*
+dist/
+
+# Test artifacts
+*.log
+coverage.out
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+go.sum
